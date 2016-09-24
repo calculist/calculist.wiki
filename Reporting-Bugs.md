@@ -1,0 +1,1 @@
+Use [Issues](https://github.com/calculist/calculist/issues) to report bugs, or email [dan@calculist.io](mailto:dan@calculist.io).
