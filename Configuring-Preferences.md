@@ -1,9 +1,9 @@
-Your preferences list can be found at app.calculist.io/username/preferences (where "username" is your username).
+Your preferences list can be found at `app.calculist.io/username/preferences` (where `username` is your username).
 
 This list contains three items:
 
-- `keyboard shortcuts`
-- `templates`
+- [`keyboard shortcuts`](https://github.com/calculist/calculist/wiki/Keyboard-Shortcuts)
+- [`templates`](https://github.com/calculist/calculist/wiki/Creating-and-Using-Templates)
 - `default theme`
 
 The `keyboard shortcuts` defined here will apply globally across all of your lists, and `templates` defined here are available to use in all of your lists.
