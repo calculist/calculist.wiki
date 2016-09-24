@@ -1,0 +1,20 @@
+Getting Started
+===============
+
+Web
+---
+
+To sign up, visit [app.calculist.io/join](https://app.calculist.io/join) and fill in the form. During the private beta phase, you will need a valid invite code to get access. After signing up, you will receive a confirmation email to validate your email address.
+
+Your profile page can be found at app.calculist.io/username (where "username" is your username). This is where you will find your list of lists.
+
+See other help topics for more info:
+
+- Configuring Preferences
+- Creating Lists
+- Navigating
+
+Desktop
+-------
+
+Coming soon ...
