@@ -1,6 +1,3 @@
-Getting Started
-===============
-
 Web
 ---
 
@@ -10,9 +7,9 @@ Your profile page can be found at app.calculist.io/username (where "username" is
 
 See other help topics for more info:
 
-- Configuring Preferences
-- Creating Lists
-- Navigating
+- [Configuring Preferences](https://github.com/calculist/calculist/wiki/Configuring-Preferences)
+- [Creating Lists](https://github.com/calculist/calculist/wiki/Creating-Lists)
+- [Navigating](https://github.com/calculist/calculist/wiki/Navigating)
 
 Desktop
 -------
