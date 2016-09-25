@@ -11,7 +11,7 @@ Welcome to Calculist!
   - [Creating Lists](https://github.com/calculist/calculist/wiki/Creating-Lists)
   - [Navigating](https://github.com/calculist/calculist/wiki/Navigating)
   - [Computation](https://github.com/calculist/calculist/wiki/Computation)
-  - [Command Mode](https://github.com/calculist/calculist/wiki/Commands-Mode)
+  - [Command Mode](https://github.com/calculist/calculist/wiki/Command-Mode)
   - [Templates](https://github.com/calculist/calculist/wiki/Templates)
   - [Importing and Exporting](https://github.com/calculist/calculist/wiki/Importing-and-Exporting)
   - [Keyboard Shortcuts](https://github.com/calculist/calculist/wiki/Keyboard-Shortcuts)
