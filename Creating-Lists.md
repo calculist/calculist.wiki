@@ -1,4 +1,4 @@
-To create a new list document, use the `new list` command. You must specify a title, and optionally a handle. 
+To create a new list document, use the `new list` command (see [Command Mode](https://github.com/calculist/calculist/wiki/Command-Mode) for how to use commands). You must specify a title, and optionally a handle. 
 
 ```
 new list "My New List"
