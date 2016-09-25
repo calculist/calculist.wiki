@@ -3,7 +3,7 @@ Your preferences list can be found at `app.calculist.io/username/preferences` (w
 This list contains three items:
 
 - [`keyboard shortcuts`](https://github.com/calculist/calculist/wiki/Keyboard-Shortcuts)
-- [`templates`](https://github.com/calculist/calculist/wiki/Creating-and-Using-Templates)
+- [`templates`](https://github.com/calculist/calculist/wiki/Templates)
 - `default theme`
 
 The `keyboard shortcuts` defined here will apply globally across all of your lists, and `templates` defined here are available to use in all of your lists.
