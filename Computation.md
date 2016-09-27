@@ -43,6 +43,11 @@ is equivalent to
 hypotenuse [=] sqrt(3 * 3 + 4 * 4)
 ```
 
+Computable Expressions
+======================
+
+The expression language in Calculist is a simplified form of JavaScript. Calculist supports JavaScript [arithmetic operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Arithmetic_Operators), [comparison operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Comparison_Operators), [logical operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Logical_Operators), and some others. The language is a work in progress. This section of the wiki will become more fleshed out over time.
+
 Variables and Scoping
 =====================
 
@@ -61,3 +66,23 @@ last item [=] first_item + nested_item
 ```
 the expression `first_item + nested_item` will result in an error because the variable `nested_item` is indented under `first_item` and therefore outside the scope of `last_item`. As a general rule, a variable is within the scope of an item only if it is declared upwards in the hierarchy of items.
 
+Built in Variables
+==================
+
+There are several built in variables that can be used in computable expressions. As a general convention, variables that start with the dollar sign `$` are properties of the current item.
+
+- `$name` is the name of the current item.
+- `$index` is the numerical order of the current item in the current array of items, starting at `0`.
+- `$items` is the array of sub-items directly under the current item.
+- `$parent` is the parent item of the current item.
+
+There are also global variables that remain constant. The properties and functions of the JavaScript `Math` object are all globally available. See [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math) for more details. Listed below are the available constant variables. As a general convention, constant variables are declared in ALL CAPS.
+
+- `E` is Euler's constant and the base of natural logarithms, approximately 2.718.
+- `LN2` is the natural logarithm of 2, approximately 0.693.
+- `LN10` is the natural logarithm of 10, approximately 2.303.
+- `LOG2E` is the base 2 logarithm of E, approximately 1.443.
+- `LOG10E` is the base 10 logarithm of E, approximately 0.434.
+- `PI` is the ratio of the circumference of a circle to its diameter, approximately 3.14159.
+- `SQRT1_2` is the square root of 1/2; equivalently, 1 over the square root of 2, approximately 0.707.
+- `SQRT2` is the square root of 2, approximately 1.414.
