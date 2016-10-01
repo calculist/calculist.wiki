@@ -1,3 +1,5 @@
+To enter command mode, the default keyboard shortcut is `ctrl + enter`. You can also enter command mode by double clicking on an item. You can exit command mode by pressing `esc` or clicking outside of the current item.
+
 The Commands
 ============
 
