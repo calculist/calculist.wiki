@@ -9,6 +9,7 @@ Welcome to Calculist!
   - [Getting Started](https://github.com/calculist/calculist/wiki/Getting-Started)
   - [Configuring Preferences](https://github.com/calculist/calculist/wiki/Configuring-Preferences)
   - [Creating Lists](https://github.com/calculist/calculist/wiki/Creating-Lists)
+  - [Backing Up Your Data](https://github.com/calculist/calculist/wiki/Backing-Up-Your-Data)
   - [Navigating](https://github.com/calculist/calculist/wiki/Navigating)
   - [Computation](https://github.com/calculist/calculist/wiki/Computation)
   - [Command Mode](https://github.com/calculist/calculist/wiki/Command-Mode)
