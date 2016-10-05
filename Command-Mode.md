@@ -105,6 +105,7 @@ Other
 - `undo`
 - `redo`
 - `new list`
+- `permanently delete list`
 - `change theme`
 - `template`
 - `make template`
