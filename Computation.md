@@ -86,3 +86,52 @@ There are also global variables that remain constant. The properties and functio
 - `PI` is the ratio of the circumference of a circle to its diameter, approximately 3.14159.
 - `SQRT1_2` is the square root of 1/2; equivalently, 1 over the square root of 2, approximately 0.707.
 - `SQRT2` is the square root of 2, approximately 1.414.
+
+Built in Functions
+==================
+
+- Functions that return items
+  - `$item(name/index/regexp/function)` returns the first matching item that is downward in the hierarchy of the current item
+  - `^item(name/index/regexp/function)` returns the first matching item that is upward in the hierarchy, above the current item
+  - `itemOf(item, name/index/regexp/function)` returns the first matching item that is downward in the hierarchy of the provided item
+- Functions that return arrays
+  - `itemsOf(item)` returns the items of the provided item
+  - `filter(array, function)` returns a subset of items/values in `array` for which `function` returns a truthy value
+  - `map(array, function)`
+  - `reduce(array, function, value)`
+  - `uniq(array)`
+  - `reverse(array)`
+  - `difference(array, array)`
+  - `intersection(array, array)`
+  - `union(array, array)`
+  - `xor(array, array)`
+  - `zip(array, array)`
+  - `unzip(array)`
+- Functions that return values in arrays
+  - `find(array, function)`
+  - `findLast(array, function)`
+- Functions that return numbers
+  - `count(array)` returns the number of values/items in `array`
+  - `sum(array)` returns the sum of the values in `array`
+  - see [Math Functions](https://github.com/calculist/calculist/wiki/Math-Functions) for more
+- Functions that return strings
+  - `join(array, string)`
+- Functions that return booleans
+  - `isArray(object)`
+  - `isNumber(object)`
+  - `isString(object)`
+  - `isFunction(object)`
+- Functions that return functions
+  - `item(name/index/regexp/function)` returns a function that returns an item that is downward in the hierarchy of the given item
+  - logic
+    - `and(functions...)` returns a function that returns true if _all_ of the functions in `functions` return truthy when invoked
+    - `or(functions...)` returns a function that returns true if _any_ of the functions in `functions` return truthy when invoked
+    - `not(function)` returns a function that returns the opposite boolean value of the return value of `function` when invoked
+    - `eq(value)` returns a function that returns true if the given argument is equal to `value`
+    - `gt(value)` returns a function that returns true if the given argument is greater than `value`
+    - `gte(value)` returns a function that returns true if the given argument is greater than or equal to `value`
+    - `lt(value)` returns a function that returns true if the given argument is less than `value`
+    - `lte(value)` returns a function that returns true if the given argument is less than or equal to `value`
+  - function composition
+    - `compose(functions...)`
+    - `flow(functions...)`

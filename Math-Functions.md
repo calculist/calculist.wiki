@@ -1,0 +1,5 @@
+- Most methods of [the JavaScript Math object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math)
+- Most methods of [simple-statistics.js](http://simplestatistics.org/docs)
+- `binomialCoefficient(n, k)`
+- `degreesToRadians(degrees)`
+- `radiansToDegrees(radians)`
