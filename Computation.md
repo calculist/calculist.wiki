@@ -66,6 +66,45 @@ last item [=] first_item + nested_item
 ```
 the expression `first_item + nested_item` will result in an error because the variable `nested_item` is indented under `first_item` and therefore outside the scope of `last_item`. As a general rule, a variable is within the scope of an item only if it is declared upwards in the hierarchy of items.
 
+Accessors
+=========
+
+There are multiple ways to access items that are not in scope. Two of which are
+
+- dot notation (e.g. `a.b`)
+- square bracket notation (e.g. `a["b"]`)
+
+Dot notation allows you to access individual items that are not in scope, via items that are in scope. For example
+```
+parts
+  hubs [:] 39
+  spokes [:] 14
+  rims [:] 50
+  tires [:] 20
+  handlebars [:] 48
+  frame [:] 380
+  fork [:] 40
+  seat [:] 33
+wheels [=] parts.hubs + parts.rims + parts.spokes + parts.tires
+```
+
+Square bracket notation allows you select an array of items that have the same name. If you think of the items as a spreadsheet, the square bracket notation allows you to select a column in the spreadsheet. For example
+```
+data
+  2016-10-10
+    temperature [:] 54
+    humidity [:] 0.85
+  2016-10-11
+    temperature [:] 49
+    humidity [:] 0.8
+  2016-10-12
+    temperature [:] 52
+    humidity [:] 0.76
+median temp [=] median(data["temperature"])
+median humidity [=] median(data["humidity"])
+```
+
+
 Built in Variables
 ==================
 
@@ -93,6 +132,7 @@ Built in Functions
 - Functions that return items
   - `$item(name/index/regexp/function)` returns the first matching item that is downward in the hierarchy of the current item
   - `^item(name/index/regexp/function)` returns the first matching item that is upward in the hierarchy, above the current item
+  - `*item(name/index/regexp/function)` does a full scan of the entire list, starting at the top, and returns the first matching item
   - `itemOf(item, name/index/regexp/function)` returns the first matching item that is downward in the hierarchy of the provided item
 - Functions that return arrays
   - `itemsOf(item)` returns the items of the provided item
