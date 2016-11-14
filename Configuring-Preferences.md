@@ -4,15 +4,9 @@ This list contains three items:
 
 - [`keyboard shortcuts`](https://github.com/calculist/calculist/wiki/Keyboard-Shortcuts)
 - [`templates`](https://github.com/calculist/calculist/wiki/Templates)
-- `default theme`
+- `onpageload`
 
-The `keyboard shortcuts` defined here will apply globally across all of your lists, and `templates` defined here are available to use in all of your lists.
-
-Your `default theme` changes the colors of the interface. There are currently three available themes:
-
-- `light`
-- `dark`
-- `sandcastle`
+The `keyboard shortcuts` defined here will apply globally across all of your lists, and `templates` defined here are available to use in all of your lists. The items under `onpageload` are commands that get executed whenever the page loads.
 
 If you make changes to your preferences, you must refresh the page of any other open lists for those changes to take effect.
 
@@ -76,6 +70,11 @@ my preferences
       Friday
       Saturday
       Sunday
-  default theme
-    light
+  onpageload
+    // remove the "//" to execute the commands when the page loads
+    // hide header
+    // change theme "dark"
+      default theme is "light"
+    // change font "Courier New"
+      see fonts.google.com for other available fonts
 ```
