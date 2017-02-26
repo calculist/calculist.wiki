@@ -114,6 +114,7 @@ There are several built in variables that can be used in computable expressions.
 - `$index` is the numerical order of the current item in the current array of items, starting at `0`.
 - `$items` is the array of sub-items directly under the current item.
 - `$parent` is the parent item of the current item.
+- `$value` is the value of the current item. Note that this variable is only available in the context of a command.
 
 There are also global variables that remain constant. The properties and functions of the JavaScript `Math` object are all globally available. See [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math) for more details. Listed below are the available constant variables. As a general convention, constant variables are declared in ALL CAPS.
 
@@ -137,14 +138,14 @@ Built in Functions
 - Functions that return arrays
   - `itemsOf(item)` returns the items of the provided item
   - `filter(array, function)` returns a subset of items/values in `array` for which `function` returns a truthy value
-  - `map(array, function)`
-  - `reduce(array, function, value)`
-  - `uniq(array)`
-  - `reverse(array)`
-  - `difference(array, array)`
-  - `intersection(array, array)`
-  - `union(array, array)`
-  - `xor(array, array)`
+  - `map(array, function)` returns an array of the return values of `function`
+  - `reduce(array, function, value)` returns the final return value of `function`
+  - `uniq(array)` returns an array of the unique values in `array`
+  - `reverse(array)` returns a reversed version of `array`
+  - `difference(array0, array1)` returns an array of the values of `array0` that are not found in `array1`
+  - `intersection(array0, array1)` returns an array of the common values of `array0` and `array1`
+  - `union(array0, array1, array2...)` returns an array of the unique values found in either `array0`, `array1`, or both arrays
+  - `xor(array0, array1)` returns an array of the unique values found in either `array0`, `array1`, but not both
   - `zip(array, array)`
   - `unzip(array)`
 - Functions that return values in arrays

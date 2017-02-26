@@ -1,4 +1,8 @@
-To enter command mode, the default keyboard shortcut is `ctrl + enter`. You can also enter command mode by double clicking on an item. You can exit command mode by pressing `esc` or clicking outside of the current item.
+To enter command mode, the default keyboard shortcut is `ctrl + enter`. You can also enter command mode by double clicking on an item. You can exit command mode by pressing `esc` or clicking outside of the current item. Many commands accept arguments, which are computed expressions. Computed expressions that begin with an alphanumeric character should be wrapped in parentheses. For example, the following command adds an item with the text "time [=] 0" to each item in `$items` that does not already contain an item named "time".
+
+```
+for each ( filter($items, not(item("time"))) ), add item "time [=] 0"
+```
 
 The Commands
 ============
@@ -89,6 +93,7 @@ Command Loops
 
 - `for each item,`
 - `for each item recursively,`
+- `for each ( computed_array_of_items ),`
 
 Meta Commands
 
@@ -96,6 +101,13 @@ Meta Commands
 - `exit command mode`
 - `toggle command mode`
 - `execute previous command`
+
+Customizing the Interface
+
+- `change theme`
+- `change font`
+- `hide header`
+- `show header`
 
 Other
 
@@ -106,6 +118,5 @@ Other
 - `redo`
 - `new list`
 - `permanently delete list`
-- `change theme`
 - `template`
 - `make template`
