@@ -1,5 +1,10 @@
 - Most methods of [the JavaScript Math object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math)
+  - Note that in Calculist the `min` and `max` functions expect an array as input instead of individual numbers.
 - Most methods of [simple-statistics.js](http://simplestatistics.org/docs)
+- `gcd(a, b)` Greatest Common Divisor
+- `lcm(a, b)` Least Common Multiple
 - `binomialCoefficient(n, k)`
 - `degreesToRadians(degrees)`
 - `radiansToDegrees(radians)`
+- `polarToCartesian(r, theta)`
+- `cartesianToPolar(x, y)`
