@@ -160,6 +160,7 @@ Built in Functions
 - Functions that return booleans
   - `isArray(object)`
   - `isNumber(object)`
+  - `isInteger(object)`
   - `isString(object)`
   - `isFunction(object)`
 - Functions that return functions
