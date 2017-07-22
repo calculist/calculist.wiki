@@ -7,6 +7,14 @@ for each ( filter($items, not(item("time"))) ), add item "time [=] 0"
 The Commands
 ============
 
+Creating, Sharing, and Deleting Lists
+
+- `new list "list title"`
+- `share list with "username"`
+- `stop sharing list`
+- `stop sharing list with "username"`
+- `permanently delete list "list title"`
+
 Import
 
 - `import from csv`
@@ -116,7 +124,5 @@ Other
 - `freeze computed value`
 - `undo`
 - `redo`
-- `new list`
-- `permanently delete list`
 - `template`
 - `make template`
