@@ -3,6 +3,8 @@
 - Most methods of [simple-statistics.js](http://simplestatistics.org/docs)
 - `gcd(a, b)` Greatest Common Divisor
 - `lcm(a, b)` Least Common Multiple
+- `mod(a, b)` Modulo
+- `fraction(numerator, denominator)` returns a string representation of the simplified fraction
 - `binomialCoefficient(n, k)`
 - `degreesToRadians(degrees)`
 - `radiansToDegrees(radians)`
