@@ -153,6 +153,7 @@ Built in Functions
   - `findLast(array, function)`
 - Functions that return numbers
   - `count(array)` returns the number of values/items in `array`
+  - `rcount(array)` returns the recursive count of all items and sub-items in `array`
   - `sum(array)` returns the sum of the values in `array`
   - see [Math Functions](https://github.com/calculist/calculist/wiki/Math-Functions) for more
 - Functions that return strings
