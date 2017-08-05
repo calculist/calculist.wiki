@@ -28,7 +28,7 @@ Export
 - `download as txt`
 - `download backup`
 
-Navigation
+Navigation (also see [Navigating](https://github.com/calculist/calculist/wiki/Navigating))
 
 - `goto`
 - `goto list`
