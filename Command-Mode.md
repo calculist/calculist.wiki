@@ -23,8 +23,7 @@ Import
 
 Export
 
-- `copy to clipboard`
-- `copy items to clipboard`
+- `copy`
 - `download as csv`
 - `download as txt`
 - `download backup`
