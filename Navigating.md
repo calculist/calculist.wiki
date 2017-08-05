@@ -3,9 +3,17 @@ Navigating a list is very similar to navigating a plain text document. The up an
 `goto`
 ------
 
-Let's start with the `goto` command. This command takes as input an item's guid, name, index, or the item object itself, and selects the given item. For example, by default, the keyboard shortcut `alt + spacebar` executes the command `goto ( $parent )`, which selects the parent item of the currently selected item. This makes it easy to quickly hop upwards in the hierarchy.
+Let's start with the `goto` command. This command takes as input an item's guid, name, index, or the item object itself, and selects the given item. For example, by default, the keyboard shortcut `alt + spacebar` executes the command 
+```
+goto ( $parent )
+```
+which selects the parent item of the currently selected item. This makes it easy to quickly hop upwards in the hierarchy.
 
-A good use case for the `goto` command is navigating to bookmarked items. One way to bookmark an item is to copy it's guid using the command `copy ( $guid )`, and pasting the guid in another item where you want to be able to find it. For example, in the list below, say `item A` and `item B` are far apart from each other, but you want to be able to navigate between them easily.
+A good use case for the `goto` command is navigating to bookmarked items. One way to bookmark an item is to copy it's guid using the command
+```
+copy ( $guid )
+```
+, and pasting the guid in another item where you want to be able to find it. For example, in the list below, say `item A` and `item B` are far apart from each other, but you want to be able to navigate between them easily.
 
 ```
 item A
@@ -23,7 +31,11 @@ item B
   guid of item A [:] 36741d2e-a2a6-411f-9949-492032d8c8ad
 ```
 
-Then, when you select the item `guid of item B` under `item A` and execute the command `goto ( $value )`, you will be taken to `item B`, and likewise for `guid of item A`.
+Then, when you select the item `guid of item B` under `item A` and execute the command
+```
+goto ( $value )
+```
+you will be taken to `item B`, and likewise for `guid of item A`.
 
 `alt + up/down`
 ---------------
