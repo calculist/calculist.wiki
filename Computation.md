@@ -110,6 +110,7 @@ Built in Variables
 
 There are several built in variables that can be used in computable expressions. As a general convention, variables that start with the dollar sign `$` are properties of the current item.
 
+- `$guid` is the globally unique identifier of the current item.
 - `$name` is the name of the current item.
 - `$index` is the numerical order of the current item in the current array of items, starting at `0`.
 - `$items` is the array of sub-items directly under the current item.
@@ -131,10 +132,11 @@ Built in Functions
 ==================
 
 - Functions that return items
-  - `$item(name/index/regexp/function)` returns the first matching item that is downward in the hierarchy of the current item
-  - `^item(name/index/regexp/function)` returns the first matching item that is upward in the hierarchy, above the current item
-  - `*item(name/index/regexp/function)` does a full scan of the entire list, starting at the top, and returns the first matching item
-  - `itemOf(item, name/index/regexp/function)` returns the first matching item that is downward in the hierarchy of the provided item
+  - `@item(guid)` returns the item with the guid `guid`
+  - `$item(name/index/function)` returns the first matching item that is downward in the hierarchy of the current item
+  - `^item(name/index/function)` returns the first matching item that is upward in the hierarchy, above the current item
+  - `*item(name/index/function)` does a full scan of the entire list, breadth first, starting at the top, and returns the first matching item
+  - `itemOf(item, name/index/function)` returns the first matching item that is downward in the hierarchy of the provided item
 - Functions that return arrays
   - `itemsOf(item)` returns the items of the provided item
   - `filter(array, function)` returns a subset of items/values in `array` for which `function` returns a truthy value
