@@ -13,7 +13,7 @@ A good use case for the `goto` command is navigating to bookmarked items. One wa
 ```
 copy ( $guid )
 ```
-, and pasting the guid in another item where you want to be able to find it. For example, in the list below, say `item A` and `item B` are far apart from each other, but you want to be able to navigate between them easily.
+and pasting the guid in another item where you want to be able to find it. For example, in the list below, say `item A` and `item B` are far apart from each other, but you want to be able to navigate between them easily.
 
 ```
 item A
