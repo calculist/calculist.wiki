@@ -167,6 +167,7 @@ Built in Functions
   - `isString(object)`
   - `isFunction(object)`
 - Functions that return functions
+  - `lambda(string)` parses `string` and returns the function defined by `string`
   - `item(name/index/regexp/function)` returns a function that returns an item that is downward in the hierarchy of the given item
   - logic
     - `and(functions...)` returns a function that returns true if _all_ of the functions in `functions` return truthy when invoked
