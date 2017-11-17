@@ -125,3 +125,4 @@ Other
 - `redo`
 - `template`
 - `make template`
+- `pause computation`/`unpause computation`
