@@ -144,22 +144,27 @@ Built in Functions
   - `reduce(array, function, value)` returns the final return value of `function`
   - `uniq(array)` returns an array of the unique values in `array`
   - `reverse(array)` returns a reversed version of `array`
+  - `flatten(array)` returns a flattened array of each item in `array` and its descendants
+  - `ungroup(array, n)` returns a concatenated array of the descendant items of each item in `array` at depth `n` (defaults to `1`)
   - `difference(array0, array1)` returns an array of the values of `array0` that are not found in `array1`
   - `intersection(array0, array1)` returns an array of the common values of `array0` and `array1`
   - `union(array0, array1, array2...)` returns an array of the unique values found in either `array0`, `array1`, or both arrays
   - `xor(array0, array1)` returns an array of the unique values found in either `array0`, `array1`, but not both
-  - `zip(array, array)`
-  - `unzip(array)`
+  - `zip(array0, array1)` returns an ordered array of pairs of items from `array0` and `array1`
+  - `unzip(array)` returns the opposite of `zip` as an array of two arrays
 - Functions that return values in arrays
-  - `find(array, function)`
-  - `findLast(array, function)`
+  - `find(array, function)` finds the first item in `array` for which `function` returns a truthy value
+  - `findLast(array, function)` finds the last item in `array` for which `function` returns a truthy value
 - Functions that return numbers
   - `count(array)` returns the number of values/items in `array`
   - `rcount(array)` returns the recursive count of all items and sub-items in `array`
+  - `wordCount(item/array/string)` returns the number of words found in the input (recursive)
   - `sum(array)` returns the sum of the values in `array`
   - see [Math Functions](https://github.com/calculist/calculist/wiki/Math-Functions) for more
 - Functions that return strings
-  - `join(array, string)`
+  - `join(array, string)` concatenates items in `array` as a string, using `string` as the separator
+  - `name(item)` returns the name of `item` as a string
+  - `toString(item)` returns `item` as a string
 - Functions that return booleans
   - `isArray(object)`
   - `isNumber(object)`
@@ -167,7 +172,7 @@ Built in Functions
   - `isString(object)`
   - `isFunction(object)`
 - Functions that return functions
-  - `lambda(string)` parses `string` and returns the function defined by `string`
+  - `lambda(string, args...)` parses `string` and returns the function defined by `string`, with partially applied `args` (optional)
   - `item(name/index/regexp/function)` returns a function that returns an item that is downward in the hierarchy of the given item
   - logic
     - `and(functions...)` returns a function that returns true if _all_ of the functions in `functions` return truthy when invoked
@@ -179,5 +184,5 @@ Built in Functions
     - `lt(value)` returns a function that returns true if the given argument is less than `value`
     - `lte(value)` returns a function that returns true if the given argument is less than or equal to `value`
   - function composition
-    - `compose(functions...)`
-    - `flow(functions...)`
+    - `compose(functions...)` returns a function that connects the given functions from right to left
+    - `flow(functions...)` same as `compose`, except the functions are connected from left to right
